@@ -1,5 +1,3 @@
 # Advent of Code template - Node
 
-```shell
-npx degit samhwang/aoc-template
-```
+This has been moved to [Sam's AOC Starter Kit](https://github.com/samhwang/starter-kit/tree/master/templates/aoc)
